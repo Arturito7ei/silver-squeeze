@@ -1,26 +1,26 @@
 {
-  "pulledAt": "2026-11-27T23:46:12.606Z",
-  "asOf": "2026-11-25",
+  "pulledAt": "2026-12-01T06:13:27.921Z",
+  "asOf": "2026-11-27",
   "sources": [
     {
       "id": "vault-silver",
       "url": "https://thevaultreport.com/metals/silver",
-      "asOf": "2026-11-25"
+      "asOf": "2026-11-27"
     },
     {
       "id": "vault-gold",
       "url": "https://thevaultreport.com/metals/gold",
-      "asOf": "2026-11-25"
+      "asOf": "2026-11-27"
     },
     {
       "id": "vault-copper",
       "url": "https://thevaultreport.com/metals/copper",
-      "asOf": "2026-11-25"
+      "asOf": "2026-11-27"
     },
     {
       "id": "vault-platinum",
       "url": "https://thevaultreport.com/metals/platinum",
-      "asOf": "2026-11-25"
+      "asOf": "2026-11-27"
     },
     {
       "id": "eia-wti",
@@ -50,13 +50,13 @@
   ],
   "tabs": {
     "silver": {
-      "lastUpdate": "2026-11-25 (COMEX warehouse report via The Vault Report)",
+      "lastUpdate": "2026-11-27 (COMEX warehouse report via The Vault Report)",
       "sourceUrl": "https://thevaultreport.com/metals/silver",
-      "asOfExactOz": 97410000,
+      "asOfExactOz": 97390000,
       "riskScore": 22,
-      "registeredMoz": 97.41,
+      "registeredMoz": 97.39,
       "registeredDelta": -0.32,
-      "reqTotalPct": 30.2,
+      "reqTotalPct": 30.3,
       "coverageRatio": 16.7,
       "openInterestMoz": 497,
       "percentileLabel": "8-mo percentile",
@@ -64,11 +64,11 @@
       "daysCover": 78,
       "daysCoverBasis": "Withdrawal cover (registered / avg daily withdrawal)",
       "delivery": {
-        "mtdMoz": 12.45,
+        "mtdMoz": 35.45,
         "dailyNotices": 13,
         "deliveryMonth": "2026-09",
-        "intensityPct": 12.8,
-        "stops30dContracts": 2490
+        "intensityPct": 36.4,
+        "stops30dContracts": 7090
       },
       "chips": {
         "status": {
@@ -134,7 +134,7 @@
         },
         {
           "month": "Nov",
-          "value": 97.41
+          "value": 97.39
         }
       ],
       "coverageHistory": [
@@ -167,7 +167,7 @@
         0,
         30
       ],
-      "registeredDelta30dPct": -2.4,
+      "registeredDelta30dPct": -6.9,
       "registeredRange30d": {
         "low": 95.49,
         "high": 102.29
@@ -175,14 +175,14 @@
       "paperPhysicalRatio": 6
     },
     "gold": {
-      "lastUpdate": "2026-11-25 (COMEX warehouse report via The Vault Report)",
+      "lastUpdate": "2026-11-27 (COMEX warehouse report via The Vault Report)",
       "sourceUrl": "https://thevaultreport.com/metals/gold",
       "sourceComex": "https://thevaultreport.com/comex",
       "riskScore": 18,
       "registeredMoz": 14.23,
-      "eligibleMoz": 8.38,
-      "totalMoz": 22.61,
-      "reqTotalPct": 62.9,
+      "eligibleMoz": 8.32,
+      "totalMoz": 22.55,
+      "reqTotalPct": 63.1,
       "registeredDelta30dPct": -4,
       "registeredRange30d": {
         "low": 15.09,
@@ -198,7 +198,7 @@
       "daysCover": 198,
       "daysCoverBasis": "Withdrawal cover (registered / avg daily withdrawal; arrivals not counted)",
       "delivery": {
-        "stops30dContracts": 6235,
+        "stops30dContracts": 18244,
         "stops30dKoz": 623.5,
         "stops30dValueB": 3.4,
         "stops30dPctRegistered": 4.4,
@@ -294,13 +294,13 @@
       ]
     },
     "copper": {
-      "lastUpdate": "2026-11-25 (COMEX warehouse report via The Vault Report)",
+      "lastUpdate": "2026-11-27 (COMEX warehouse report via The Vault Report)",
       "sourceUrl": "https://thevaultreport.com/metals/copper",
       "sourceComex": "https://thevaultreport.com/comex",
       "riskScore": 16,
-      "registeredKst": 456.4,
-      "eligibleKst": 350.4,
-      "totalKst": 806.8,
+      "registeredKst": 457.3,
+      "eligibleKst": 350.5,
+      "totalKst": 807.9,
       "reqTotalPct": 56.6,
       "registeredDelta30dPct": -3.6,
       "registeredRange30d": {
@@ -309,18 +309,18 @@
       },
       "registeredDelta7dPct": 0,
       "crossed450KstDate": "2026-08-25",
-      "coverageRatio": 11.1,
-      "paperPhysicalRatio": 9,
+      "coverageRatio": 12.5,
+      "paperPhysicalRatio": 8,
       "impliedPaperKst": 3344,
       "openInterestContracts": 282640,
       "openInterestKst": 3533,
-      "daysCover": 493,
+      "daysCover": 496,
       "daysCoverBasis": "Withdrawal cover (registered / avg daily withdrawal; arrivals not counted)",
       "delivery": {
-        "stops30dContracts": 15378,
-        "stops30dKst": 192.2,
+        "stops30dContracts": 17753,
+        "stops30dKst": 221.9,
         "stops30dValueB": 2.6,
-        "stops30dPctRegistered": 42.1,
+        "stops30dPctRegistered": 48.5,
         "sep4Contracts": 40,
         "sep4Kst": 0.5,
         "sep4VaultFlow": "+480 st FILLING (received +1.6K, withdrawn −1.1K; eligible +480, registered 0)",
@@ -390,7 +390,7 @@
         },
         {
           "month": "Nov",
-          "value": 456.4
+          "value": 457.3
         }
       ],
       "coverageHistory": [
@@ -417,33 +417,33 @@
       ]
     },
     "platinum": {
-      "lastUpdate": "2026-11-25 (COMEX warehouse report via The Vault Report)",
+      "lastUpdate": "2026-11-27 (COMEX warehouse report via The Vault Report)",
       "sourceUrl": "https://thevaultreport.com/metals/platinum",
       "sourceComex": "https://thevaultreport.com/charts/comex/platinum",
       "sourceCot": "https://futuresbench.com/cot/platinum/",
       "riskScore": 32,
-      "registeredKoz": 100.2,
-      "eligibleKoz": 150.7,
+      "registeredKoz": 97.6,
+      "eligibleKoz": 153.3,
       "totalKoz": 250.9,
-      "reqTotalPct": 39.9,
-      "registeredDelta30dPct": -5.7,
+      "reqTotalPct": 38.9,
+      "registeredDelta30dPct": -8.2,
       "registeredDelta7dPct": -1,
       "registeredRange30d": {
         "low": 116.4,
         "high": 187.8
       },
       "below200KozDate": "2026-07-02",
-      "coverageRatio": 2,
-      "paperPhysicalRatio": 49,
+      "coverageRatio": 1.9,
+      "paperPhysicalRatio": 53,
       "impliedPaperMoz": 3.43,
       "openInterestContracts": 68059,
       "openInterestMoz": 3.403,
-      "daysCover": 15,
+      "daysCover": 14,
       "daysCoverBasis": "Withdrawal cover (registered / avg daily withdrawal; arrivals not counted)",
       "goldPlatinumSpotFootnote": "2.34 oz Au / oz Pt (Vault gold $4,450 / platinum $1,905, COMEX front-month, 2026-09-09)",
       "delivery": {
-        "stops30dContracts": 92,
-        "stops30dKoz": 4.6,
+        "stops30dContracts": 46,
+        "stops30dKoz": 2.3,
         "stops30dValueM": 8.5,
         "sep4Contracts": 7,
         "sep4Oz": 350,
@@ -514,7 +514,7 @@
         },
         {
           "month": "Nov",
-          "value": 100.2
+          "value": 97.6
         }
       ],
       "coverageHistory": [
