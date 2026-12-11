@@ -1,26 +1,26 @@
 {
-  "pulledAt": "2026-12-10T05:59:15.804Z",
-  "asOf": "2026-12-08",
+  "pulledAt": "2026-12-11T07:50:07.540Z",
+  "asOf": "2026-12-09",
   "sources": [
     {
       "id": "vault-silver",
       "url": "https://thevaultreport.com/metals/silver",
-      "asOf": "2026-12-08"
+      "asOf": "2026-12-09"
     },
     {
       "id": "vault-gold",
       "url": "https://thevaultreport.com/metals/gold",
-      "asOf": "2026-12-08"
+      "asOf": "2026-12-09"
     },
     {
       "id": "vault-copper",
       "url": "https://thevaultreport.com/metals/copper",
-      "asOf": "2026-12-08"
+      "asOf": "2026-12-09"
     },
     {
       "id": "vault-platinum",
       "url": "https://thevaultreport.com/metals/platinum",
-      "asOf": "2026-12-08"
+      "asOf": "2026-12-09"
     },
     {
       "id": "eia-wti",
@@ -35,7 +35,7 @@
     {
       "id": "eia-natgas",
       "url": "https://ir.eia.gov/ngs/wngsr.json",
-      "asOf": "2026-11-27"
+      "asOf": "2026-12-04"
     },
     {
       "id": "fred-wti",
@@ -50,25 +50,25 @@
   ],
   "tabs": {
     "silver": {
-      "lastUpdate": "2026-12-08 (COMEX warehouse report via The Vault Report)",
+      "lastUpdate": "2026-12-09 (COMEX warehouse report via The Vault Report)",
       "sourceUrl": "https://thevaultreport.com/metals/silver",
-      "asOfExactOz": 76990000,
+      "asOfExactOz": 76120000,
       "riskScore": 22,
-      "registeredMoz": 76.99,
+      "registeredMoz": 76.12,
       "registeredDelta": -0.32,
-      "reqTotalPct": 24.9,
+      "reqTotalPct": 25.1,
       "coverageRatio": 14.3,
       "openInterestMoz": 497,
       "percentileLabel": "8-mo percentile",
       "percentile2y": 77,
-      "daysCover": 60,
+      "daysCover": 58,
       "daysCoverBasis": "Withdrawal cover (registered / avg daily withdrawal)",
       "delivery": {
-        "mtdMoz": 46.02,
+        "mtdMoz": 46.7,
         "dailyNotices": 13,
         "deliveryMonth": "2026-09",
-        "intensityPct": 59.8,
-        "stops30dContracts": 9203
+        "intensityPct": 61.4,
+        "stops30dContracts": 9339
       },
       "chips": {
         "status": {
@@ -134,7 +134,7 @@
         },
         {
           "month": "Dec",
-          "value": 76.99
+          "value": 76.12
         }
       ],
       "coverageHistory": [
@@ -167,7 +167,7 @@
         0,
         30
       ],
-      "registeredDelta30dPct": -24.2,
+      "registeredDelta30dPct": -25.1,
       "registeredRange30d": {
         "low": 95.49,
         "high": 102.29
@@ -175,15 +175,15 @@
       "paperPhysicalRatio": 7
     },
     "gold": {
-      "lastUpdate": "2026-12-08 (COMEX warehouse report via The Vault Report)",
+      "lastUpdate": "2026-12-09 (COMEX warehouse report via The Vault Report)",
       "sourceUrl": "https://thevaultreport.com/metals/gold",
       "sourceComex": "https://thevaultreport.com/comex",
       "riskScore": 18,
-      "registeredMoz": 13.72,
-      "eligibleMoz": 8.39,
-      "totalMoz": 22.12,
-      "reqTotalPct": 62,
-      "registeredDelta30dPct": -3.6,
+      "registeredMoz": 13.66,
+      "eligibleMoz": 8.44,
+      "totalMoz": 22.1,
+      "reqTotalPct": 61.8,
+      "registeredDelta30dPct": -4.1,
       "registeredRange30d": {
         "low": 15.09,
         "high": 15.19
@@ -198,7 +198,7 @@
       "daysCover": 192,
       "daysCoverBasis": "Withdrawal cover (registered / avg daily withdrawal; arrivals not counted)",
       "delivery": {
-        "stops30dContracts": 20326,
+        "stops30dContracts": 20855,
         "stops30dKoz": 623.5,
         "stops30dValueB": 3.4,
         "stops30dPctRegistered": 4.4,
@@ -271,7 +271,7 @@
         },
         {
           "month": "Dec",
-          "value": 13.72
+          "value": 13.66
         }
       ],
       "coverageHistory": [
@@ -294,15 +294,15 @@
       ]
     },
     "copper": {
-      "lastUpdate": "2026-12-08 (COMEX warehouse report via The Vault Report)",
+      "lastUpdate": "2026-12-09 (COMEX warehouse report via The Vault Report)",
       "sourceUrl": "https://thevaultreport.com/metals/copper",
       "sourceComex": "https://thevaultreport.com/comex",
       "riskScore": 16,
-      "registeredKst": 451.9,
-      "eligibleKst": 381.7,
-      "totalKst": 833.6,
-      "reqTotalPct": 54.2,
-      "registeredDelta30dPct": -5.5,
+      "registeredKst": 452.2,
+      "eligibleKst": 380.7,
+      "totalKst": 832.9,
+      "reqTotalPct": 54.3,
+      "registeredDelta30dPct": -5.6,
       "registeredRange30d": {
         "low": 469.1,
         "high": 479
@@ -317,10 +317,10 @@
       "daysCover": 479,
       "daysCoverBasis": "Withdrawal cover (registered / avg daily withdrawal; arrivals not counted)",
       "delivery": {
-        "stops30dContracts": 19432,
-        "stops30dKst": 242.9,
+        "stops30dContracts": 19760,
+        "stops30dKst": 247,
         "stops30dValueB": 2.6,
-        "stops30dPctRegistered": 53.8,
+        "stops30dPctRegistered": 54.6,
         "sep4Contracts": 40,
         "sep4Kst": 0.5,
         "sep4VaultFlow": "+480 st FILLING (received +1.6K, withdrawn −1.1K; eligible +480, registered 0)",
@@ -390,7 +390,7 @@
         },
         {
           "month": "Dec",
-          "value": 451.9
+          "value": 452.2
         }
       ],
       "coverageHistory": [
@@ -417,16 +417,16 @@
       ]
     },
     "platinum": {
-      "lastUpdate": "2026-12-08 (COMEX warehouse report via The Vault Report)",
+      "lastUpdate": "2026-12-09 (COMEX warehouse report via The Vault Report)",
       "sourceUrl": "https://thevaultreport.com/metals/platinum",
       "sourceComex": "https://thevaultreport.com/charts/comex/platinum",
       "sourceCot": "https://futuresbench.com/cot/platinum/",
       "riskScore": 32,
-      "registeredKoz": 71,
-      "eligibleKoz": 175.3,
+      "registeredKoz": 70,
+      "eligibleKoz": 176.2,
       "totalKoz": 246.2,
-      "reqTotalPct": 28.8,
-      "registeredDelta30dPct": -29.6,
+      "reqTotalPct": 28.4,
+      "registeredDelta30dPct": -30.6,
       "registeredDelta7dPct": -1,
       "registeredRange30d": {
         "low": 116.4,
@@ -434,7 +434,7 @@
       },
       "below200KozDate": "2026-07-02",
       "coverageRatio": 1.3,
-      "paperPhysicalRatio": 77,
+      "paperPhysicalRatio": 78,
       "impliedPaperMoz": 3.43,
       "openInterestContracts": 68059,
       "openInterestMoz": 3.403,
@@ -514,7 +514,7 @@
         },
         {
           "month": "Dec",
-          "value": 71
+          "value": 70
         }
       ],
       "coverageHistory": [
@@ -537,16 +537,16 @@
       ]
     },
     "natgas": {
-      "lastUpdate": "2026-11-27 (EIA weekly storage, released 2026-Dec-0)",
+      "lastUpdate": "2026-12-04 (EIA weekly storage, released 2026-Dec-1)",
       "sourceUrl": "https://ir.eia.gov/ngs/ngs.html",
       "sourceJson": "https://ir.eia.gov/ngs/wngsr.json",
       "riskScore": 18,
-      "workingGasBcf": 3834,
-      "weeklyChangeBcf": -24,
-      "fiveYearAvgBcf": 3738,
-      "yearAgoBcf": 3925,
-      "vsFiveYearPct": 2.6,
-      "vsYearAgoPct": -2.3,
+      "workingGasBcf": 3811,
+      "weeklyChangeBcf": -23,
+      "fiveYearAvgBcf": 3642,
+      "yearAgoBcf": 3771,
+      "vsFiveYearPct": 4.6,
+      "vsYearAgoPct": 1.1,
       "coverageRatio": 18.2,
       "paperPhysicalRatio": 5.5,
       "openInterestContracts": 1762883,
@@ -554,17 +554,17 @@
       "daysCover": 36,
       "daysCoverBasis": "Working gas / ~90 Bcf/d US dry-gas use (EIA STEO)",
       "flow": {
-        "netBcf": -24,
-        "regionalLeader": "East -4 Bcf, Midwest -13 Bcf",
-        "reportWeek": "2026-11-27",
-        "vsFiveYearPct": 2.6
+        "netBcf": -23,
+        "regionalLeader": "East -11 Bcf, Midwest -19 Bcf",
+        "reportWeek": "2026-12-04",
+        "vsFiveYearPct": 4.6
       },
       "regions": {
-        "east": -4,
-        "midwest": -13,
-        "southCentral": 1,
-        "pacific": -3,
-        "mountain": -5
+        "east": -11,
+        "midwest": -19,
+        "southCentral": 12,
+        "pacific": -2,
+        "mountain": -3
       },
       "chips": {
         "status": {
@@ -592,17 +592,17 @@
         {
           "severity": "info",
           "label": "WITHIN 5-YR RANGE",
-          "text": "EIA: Lower-48 working gas within the five-year historical range for week ending 2026-11-27"
+          "text": "EIA: Lower-48 working gas within the five-year historical range for week ending 2026-12-04"
         },
         {
           "severity": "info",
           "label": "ABOVE 5-YR AVG",
-          "text": "3,834 Bcf working gas — +2.6% vs 5-yr avg (3,738 Bcf)"
+          "text": "3,811 Bcf working gas — +4.6% vs 5-yr avg (3,642 Bcf)"
         },
         {
           "severity": "info",
           "label": "WITHDRAWAL WEEK",
-          "text": "Net -24 Bcf — East -4, Midwest -13, South Central +1, Pacific -3, Mountain -5"
+          "text": "Net -23 Bcf — East -11, Midwest -19, South Central +12, Pacific -2, Mountain -3"
         },
         {
           "severity": "info",
@@ -617,16 +617,16 @@
       ],
       "storageHistory": [
         {
-          "month": "11/27",
-          "value": 3925
-        },
-        {
-          "month": "11/20",
-          "value": 3858
+          "month": "12/04",
+          "value": 3771
         },
         {
           "month": "11/27",
           "value": 3834
+        },
+        {
+          "month": "12/04",
+          "value": 3811
         }
       ],
       "coverageHistory": [
@@ -655,7 +655,7 @@
           "value": 18.2
         }
       ],
-      "storageAvg": 3738,
+      "storageAvg": 3642,
       "storageLowBand": 2800,
       "coverageAvg": 18,
       "coverageTight": 10,
