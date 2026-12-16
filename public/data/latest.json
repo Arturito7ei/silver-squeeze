@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-16T07:31:29.781Z",
+  "pulledAt": "2026-12-16T22:48:13.698Z",
   "asOf": "2026-12-14",
   "sources": [
     {
@@ -40,12 +40,12 @@
     {
       "id": "fred-wti",
       "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-      "asOf": "2026-12-08"
+      "asOf": "2026-12-15"
     },
     {
       "id": "fred-brent",
       "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-08"
+      "asOf": "2026-12-15"
     }
   ],
   "tabs": {
@@ -434,7 +434,7 @@
       },
       "below200KozDate": "2026-07-02",
       "coverageRatio": 1.2,
-      "paperPhysicalRatio": 81,
+      "paperPhysicalRatio": 82,
       "impliedPaperMoz": 3.43,
       "openInterestContracts": 68059,
       "openInterestMoz": 3.403,
@@ -807,14 +807,14 @@
       ]
     },
     "brent": {
-      "lastUpdate": "2026-12-08 (FRED DCOILWTICO / DCOILBRENTEU)",
+      "lastUpdate": "2026-12-15 (FRED DCOILWTICO / DCOILBRENTEU)",
       "sourceSpread": "https://thevaultreport.com/oil/wti-brent-spread",
       "sourceOi": "https://www.tradingster.com/cot/legacy-futures/06765T",
       "sourceIce": "https://www.ice.com/products/219/Brent-Crude-Futures",
       "riskScore": 24,
-      "wtiUsd": 84.21,
-      "brentUsd": 101.36,
-      "spreadUsd": -17.15,
+      "wtiUsd": 77.73,
+      "brentUsd": 83.33,
+      "spreadUsd": -5.6,
       "spreadRangeLow": -12.24,
       "spreadRangeHigh": 2.45,
       "spreadRangeLabel": "Jun 2–Sep 1 observed range on Vault Report",
@@ -1009,26 +1009,6 @@
   },
   "series": {
     "spreadDaily": [
-      {
-        "month": "06/17",
-        "value": 0.32
-      },
-      {
-        "month": "06/18",
-        "value": 1
-      },
-      {
-        "month": "06/22",
-        "value": 2.45
-      },
-      {
-        "month": "06/23",
-        "value": -1.07
-      },
-      {
-        "month": "06/24",
-        "value": -0.67
-      },
       {
         "month": "06/25",
         "value": -1.07
@@ -1488,6 +1468,26 @@
       {
         "month": "12/08",
         "value": -17.15
+      },
+      {
+        "month": "12/09",
+        "value": -11.77
+      },
+      {
+        "month": "12/10",
+        "value": -7.08
+      },
+      {
+        "month": "12/11",
+        "value": -5.37
+      },
+      {
+        "month": "12/14",
+        "value": -5.09
+      },
+      {
+        "month": "12/15",
+        "value": -5.6
       }
     ],
     "spreadMonthly": [
@@ -1585,7 +1585,7 @@
       },
       {
         "month": "12/26",
-        "value": -13.55
+        "value": -10.56
       }
     ],
     "copperGoldMonthly": [
