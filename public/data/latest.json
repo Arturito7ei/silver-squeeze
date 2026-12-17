@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-16T22:48:13.698Z",
+  "pulledAt": "2026-12-17T20:04:15.231Z",
   "asOf": "2026-12-14",
   "sources": [
     {
@@ -35,7 +35,7 @@
     {
       "id": "eia-natgas",
       "url": "https://ir.eia.gov/ngs/wngsr.json",
-      "asOf": "2026-12-04"
+      "asOf": "2026-12-11"
     },
     {
       "id": "fred-wti",
@@ -64,11 +64,11 @@
       "daysCover": 54,
       "daysCoverBasis": "Withdrawal cover (registered / avg daily withdrawal)",
       "delivery": {
-        "mtdMoz": 49,
+        "mtdMoz": 48.02,
         "dailyNotices": 13,
         "deliveryMonth": "2026-09",
-        "intensityPct": 67.5,
-        "stops30dContracts": 9800
+        "intensityPct": 66.2,
+        "stops30dContracts": 9603
       },
       "chips": {
         "status": {
@@ -198,7 +198,7 @@
       "daysCover": 192,
       "daysCoverBasis": "Withdrawal cover (registered / avg daily withdrawal; arrivals not counted)",
       "delivery": {
-        "stops30dContracts": 20232,
+        "stops30dContracts": 20063,
         "stops30dKoz": 623.5,
         "stops30dValueB": 3.4,
         "stops30dPctRegistered": 4.4,
@@ -317,10 +317,10 @@
       "daysCover": 473,
       "daysCoverBasis": "Withdrawal cover (registered / avg daily withdrawal; arrivals not counted)",
       "delivery": {
-        "stops30dContracts": 19584,
-        "stops30dKst": 244.8,
+        "stops30dContracts": 19141,
+        "stops30dKst": 239.3,
         "stops30dValueB": 2.6,
-        "stops30dPctRegistered": 53.4,
+        "stops30dPctRegistered": 52.2,
         "sep4Contracts": 40,
         "sep4Kst": 0.5,
         "sep4VaultFlow": "+480 st FILLING (received +1.6K, withdrawn −1.1K; eligible +480, registered 0)",
@@ -537,16 +537,16 @@
       ]
     },
     "natgas": {
-      "lastUpdate": "2026-12-04 (EIA weekly storage, released 2026-Dec-1)",
+      "lastUpdate": "2026-12-11 (EIA weekly storage, released 2026-Dec-1)",
       "sourceUrl": "https://ir.eia.gov/ngs/ngs.html",
       "sourceJson": "https://ir.eia.gov/ngs/wngsr.json",
       "riskScore": 18,
-      "workingGasBcf": 3811,
-      "weeklyChangeBcf": -23,
-      "fiveYearAvgBcf": 3642,
-      "yearAgoBcf": 3771,
-      "vsFiveYearPct": 4.6,
-      "vsYearAgoPct": 1.1,
+      "workingGasBcf": 3756,
+      "weeklyChangeBcf": -55,
+      "fiveYearAvgBcf": 3537,
+      "yearAgoBcf": 3603,
+      "vsFiveYearPct": 6.2,
+      "vsYearAgoPct": 4.2,
       "coverageRatio": 18.2,
       "paperPhysicalRatio": 5.5,
       "openInterestContracts": 1762883,
@@ -554,17 +554,17 @@
       "daysCover": 36,
       "daysCoverBasis": "Working gas / ~90 Bcf/d US dry-gas use (EIA STEO)",
       "flow": {
-        "netBcf": -23,
-        "regionalLeader": "East -11 Bcf, Midwest -19 Bcf",
-        "reportWeek": "2026-12-04",
-        "vsFiveYearPct": 4.6
+        "netBcf": -55,
+        "regionalLeader": "East -10 Bcf, Midwest -21 Bcf",
+        "reportWeek": "2026-12-11",
+        "vsFiveYearPct": 6.2
       },
       "regions": {
-        "east": -11,
-        "midwest": -19,
-        "southCentral": 12,
-        "pacific": -2,
-        "mountain": -3
+        "east": -10,
+        "midwest": -21,
+        "southCentral": -9,
+        "pacific": -7,
+        "mountain": -9
       },
       "chips": {
         "status": {
@@ -592,17 +592,17 @@
         {
           "severity": "info",
           "label": "WITHIN 5-YR RANGE",
-          "text": "EIA: Lower-48 working gas within the five-year historical range for week ending 2026-12-04"
+          "text": "EIA: Lower-48 working gas within the five-year historical range for week ending 2026-12-11"
         },
         {
           "severity": "info",
           "label": "ABOVE 5-YR AVG",
-          "text": "3,811 Bcf working gas — +4.6% vs 5-yr avg (3,642 Bcf)"
+          "text": "3,756 Bcf working gas — +6.2% vs 5-yr avg (3,537 Bcf)"
         },
         {
           "severity": "info",
           "label": "WITHDRAWAL WEEK",
-          "text": "Net -23 Bcf — East -11, Midwest -19, South Central +12, Pacific -2, Mountain -3"
+          "text": "Net -55 Bcf — East -10, Midwest -21, South Central -9, Pacific -7, Mountain -9"
         },
         {
           "severity": "info",
@@ -617,16 +617,16 @@
       ],
       "storageHistory": [
         {
-          "month": "12/04",
-          "value": 3771
-        },
-        {
-          "month": "11/27",
-          "value": 3834
+          "month": "12/11",
+          "value": 3603
         },
         {
           "month": "12/04",
           "value": 3811
+        },
+        {
+          "month": "12/11",
+          "value": 3756
         }
       ],
       "coverageHistory": [
@@ -655,7 +655,7 @@
           "value": 18.2
         }
       ],
-      "storageAvg": 3642,
+      "storageAvg": 3537,
       "storageLowBand": 2800,
       "coverageAvg": 18,
       "coverageTight": 10,
