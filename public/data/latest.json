@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-24T20:54:47.877Z",
+  "pulledAt": "2026-12-25T20:57:13.410Z",
   "asOf": "2026-12-23",
   "sources": [
     {
@@ -64,11 +64,11 @@
       "daysCover": 52,
       "daysCoverBasis": "Withdrawal cover (registered / avg daily withdrawal)",
       "delivery": {
-        "mtdMoz": 46.03,
+        "mtdMoz": 45.88,
         "dailyNotices": 13,
         "deliveryMonth": "2026-09",
-        "intensityPct": 63.7,
-        "stops30dContracts": 9206
+        "intensityPct": 63.5,
+        "stops30dContracts": 9175
       },
       "chips": {
         "status": {
@@ -198,7 +198,7 @@
       "daysCover": 189,
       "daysCoverBasis": "Withdrawal cover (registered / avg daily withdrawal; arrivals not counted)",
       "delivery": {
-        "stops30dContracts": 19627,
+        "stops30dContracts": 19632,
         "stops30dKoz": 623.5,
         "stops30dValueB": 3.4,
         "stops30dPctRegistered": 4.4,
@@ -317,10 +317,10 @@
       "daysCover": 461,
       "daysCoverBasis": "Withdrawal cover (registered / avg daily withdrawal; arrivals not counted)",
       "delivery": {
-        "stops30dContracts": 18595,
-        "stops30dKst": 232.4,
+        "stops30dContracts": 18432,
+        "stops30dKst": 230.4,
         "stops30dValueB": 2.6,
-        "stops30dPctRegistered": 50.5,
+        "stops30dPctRegistered": 50,
         "sep4Contracts": 40,
         "sep4Kst": 0.5,
         "sep4VaultFlow": "+480 st FILLING (received +1.6K, withdrawn −1.1K; eligible +480, registered 0)",
