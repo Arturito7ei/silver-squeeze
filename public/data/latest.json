@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-31T21:36:19.158Z",
+  "pulledAt": "2027-01-01T21:51:45.891Z",
   "asOf": "2026-12-30",
   "sources": [
     {
@@ -64,11 +64,11 @@
       "daysCover": 53,
       "daysCoverBasis": "Withdrawal cover (registered / avg daily withdrawal)",
       "delivery": {
-        "mtdMoz": 23.92,
+        "mtdMoz": 22.93,
         "dailyNotices": 13,
         "deliveryMonth": "2026-09",
-        "intensityPct": 32.9,
-        "stops30dContracts": 4783
+        "intensityPct": 31.6,
+        "stops30dContracts": 4585
       },
       "chips": {
         "status": {
@@ -198,10 +198,10 @@
       "daysCover": 190,
       "daysCoverBasis": "Withdrawal cover (registered / avg daily withdrawal; arrivals not counted)",
       "delivery": {
-        "stops30dContracts": 5730,
-        "stops30dKoz": 573,
+        "stops30dContracts": 5527,
+        "stops30dKoz": 552.7,
         "stops30dValueB": 3.4,
-        "stops30dPctRegistered": 4.3,
+        "stops30dPctRegistered": 4.2,
         "sep4Contracts": 62,
         "sep4Koz": 6.2,
         "sep4VaultFlow": "+64 oz FILLING (eligible +64, registered 0)",
@@ -317,10 +317,10 @@
       "daysCover": 477,
       "daysCoverBasis": "Withdrawal cover (registered / avg daily withdrawal; arrivals not counted)",
       "delivery": {
-        "stops30dContracts": 14520,
-        "stops30dKst": 181.5,
+        "stops30dContracts": 15130,
+        "stops30dKst": 189.1,
         "stops30dValueB": 2.6,
-        "stops30dPctRegistered": 37.5,
+        "stops30dPctRegistered": 39.1,
         "sep4Contracts": 40,
         "sep4Kst": 0.5,
         "sep4VaultFlow": "+480 st FILLING (received +1.6K, withdrawn −1.1K; eligible +480, registered 0)",
@@ -442,8 +442,8 @@
       "daysCoverBasis": "Withdrawal cover (registered / avg daily withdrawal; arrivals not counted)",
       "goldPlatinumSpotFootnote": "2.34 oz Au / oz Pt (Vault gold $4,450 / platinum $1,905, COMEX front-month, 2026-09-09)",
       "delivery": {
-        "stops30dContracts": 160,
-        "stops30dKoz": 8,
+        "stops30dContracts": 112,
+        "stops30dKoz": 5.6,
         "stops30dValueM": 8.5,
         "sep4Contracts": 7,
         "sep4Oz": 350,
